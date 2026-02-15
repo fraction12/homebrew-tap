@@ -1,6 +1,6 @@
 cask "clawk" do
-  version "1.0.0"
-  sha256 "38d6516d95c7a948bb11af2f82b772a7deb5fabe47488e82132416221df6d3b3"
+  version "1.1.0"
+  sha256 "20269e7b736f5c49948419265a3a6ef0daa93f38f4b1738e580f2b1315856fe0"
 
   url "https://github.com/fraction12/ClawK/releases/download/v#{version}/ClawK-v#{version}.zip"
   name "ClawK"
